@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Mah Kavs ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Elegant fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- Background Stars -->
+<div id="stars"></div>
+
+
+<!-- Loading Screen -->
+
+<section id="loadingScreen">
+
+    <div class="loader">
+
+        <div class="rose">
+            🌹
+        </div>
+
+        <h1>
+            Creating your surprise...
+        </h1>
+
+        <div class="loadingBar">
+            <div class="progress"></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Password Screen -->
+
+<section id="passwordScreen" class="hidden">
+
+
+    <div class="glassCard">
+
+
+        <h2>
+            Hey Mah Kavs ❤️
+        </h2>
+
+
+        <p>
+            A little surprise is waiting for you...
+        </p>
+
+
+        <input 
+        id="passwordInput"
+        type="password"
+        placeholder="Enter password">
+
+
+        <button onclick="checkPassword()">
+            Unlock 💗
+        </button>
+
+
+        <p id="error"></p>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<!-- Access Granted Screen -->
+
+<section id="accessScreen" class="hidden">
+
+
+    <div class="access">
+
+
+        <h1>
+            Access Granted ✨
+        </h1>
+
+
+        <p>
+            Some gifts are bought...
+            <br>
+            This one was built, one line of code at a time,
+            <br>
+            just for you. ❤️
+        </p>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<!-- Cinematic Intro -->
+
+<section id="introScreen" class="hidden">
+
+
+    <div class="introBox">
+
+
+        <h1 id="typingText"></h1>
+
+
+        <button onclick="openSurprise()">
+            Open My Surprise 💌
+        </button>
+
+
+    </div>
+
+
+</section>
+
+<!-- Envelope Section -->
+
+<section id="envelopeScreen" class="hidden">
+
+
+    <div class="envelopeWrapper">
+
+
+        <div class="envelope" onclick="openEnvelopeAnimation()">
+
+
+
+            <div class="flap"></div>
+
+
+            <div class="letter">
+
+                <h2>
+                    For Mah Kavs ❤️
+                </h2>
+
+                <p>
+                    A little letter is waiting inside...
+                </p>
+
+
+            </div>
+
+
+
+            <div class="seal">
+                🌹
+            </div>
+
+
+
+        </div>
+
+
+
+        <p class="clickText">
+            Click the envelope 💌
+        </p>
+
+       
+
+    </div>
+
+
+</section>
+<!-- BIRTHDAY LETTER -->
+
+<section id="letterScreen" class="hidden">
+
+
+    <div class="paper">
+
+
+        <div class="petals"></div>
+
+
+        <h1>
+            For Mah Kavs ❤️
+        </h1>
+
+
+    <div id="letterText"></div>
+
+
+
+<button 
+id="galleryButton"
+class="hidden"
+onclick="showGallery()">
+
+Open Our Memories 📸
+
+</button>
+
+
+</div>
+
+
+</section>
+
+<!-- MEMORY GALLERY -->
+
+<section id="galleryScreen" class="hidden">
+
+    <h1 class="galleryTitle">
+        Beautiful Memories Wall📸
+    </h1>
+
+    <p class="gallerySubtitle">
+        Every picture tells a story...
+    </p>
+
+    <div class="gallery">
+
+        <div class="photoCard">
+            <img src="assets/photos/p1.jpeg" alt="">
+            <span>Selfie Queen ❤️</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p2.jpeg" alt="">
+            <span>Ohh hello, beauty🌸</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p3.jpeg" alt="">
+            <span>Another day, another slay 💃</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p4.jpeg" alt="">
+            <span>Warning: Too much cuteness detected 🚨</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p5.jpeg" alt="">
+            <span>Our first night show🕺</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p6.jpeg" alt="">
+            <span>The camera had a favourite today 😉</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p7.jpeg" alt="">
+            <span>A little sunshine captured 📸</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p8.jpeg" alt="">
+            <span>The US 🎀</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p9.jpeg" alt="">
+            <span>Gangsters who? 😎</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p10.jpeg" alt="">
+            <span>Golden memories 🌅</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p11.jpeg" alt="">
+            <span>Remember that day ??✨</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p12.jpeg" alt="">
+            <span>Happy together 💛
+                The reason this photo exists in my favourites ❤️
+            </span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p13.jpeg" alt="">
+            <span>Serving looks without even trying 💅</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p14.jpeg" alt="">
+            <span>Cute face, dangerous personality 🚨</span>
+        </div>
+
+        <div class="photoCard">
+            <img src="assets/photos/p15.jpeg" alt="">
+            <span>Need a caption? 💜</span>
+        </div>
+
+    </div>
+
+    <button onclick="showScrapbook()">
+        Continue to Scrapbook 📖
+    </button>
+
+</section>
+
+<!-- =======================
+SCRAPBOOK
+======================= -->
+
+<section id="scrapbookScreen" class="hidden">
+
+    <h1 class="scrapTitle">Our Little Scrapbook 📖</h1>
+
+    <div class="book">
+
+        <!-- Page 1 -->
+        <div class="scrapPage active">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc1.jpeg">
+            </div>
+            <h2>Our First Sunrise 🌅</h2>
+
+            <p>
+                This frame holds a whole story 🌙
+            </p>
+
+        </div>
+
+        <!-- Page 2 -->
+        <div class="scrapPage">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc2.jpeg">
+            </div>
+
+            <h2>Laughing Together 😂</h2>
+
+            <p>
+                Every random conversation somehow
+                became my favourite part of the day.
+            </p>
+
+        </div>
+
+        <!-- Page 3 -->
+        <div class="scrapPage">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc3.jpeg">
+            </div>
+
+            <h2>Beautiful Chaos 🌸</h2>
+
+            <p>
+                Thank you for making ordinary
+                moments unforgettable.
+            </p>
+
+        </div>
+
+        <!-- Page 4 -->
+        <div class="scrapPage">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc4.jpeg">
+            </div>
+
+            <h2>Forever Memory 🤍</h2>
+
+            <p>
+                No matter where life takes us,
+                these memories will always stay.
+            </p>
+
+        </div>
+        <!-- Page 5-->
+        <div class="scrapPage">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc5.jpeg">
+            </div>
+
+            <h2>The good, the bad, and the dramatic 😂</h2>
+
+            <p>
+                Three reasons why peace was never an option 💀
+            </p>
+
+        </div>
+        <!-- Page 6 -->
+        <div class="scrapPage">
+
+            <div class="photoFrame">
+                <img src="assets/photos/sc6.jpeg">
+            </div>
+
+            <h2>Three idiots, one beautiful memory 🤍</h2>
+
+            <p>
+                Captured: one of our favourite moments 😍💖
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="scrapButtons">
+
+        <button onclick="previousPage()">
+            ⬅ Previous
+        </button>
+
+        <button onclick="nextPage()">
+            Next ➡
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Image Popup -->
+
+<div id="imagePopup" class="hidden">
+
+    <span id="closePopup">&times;</span>
+
+    <img id="popupImage">
+
+</div>
+
+<!-- =======================
+AWARDS
+======================= -->
+
+<section id="awardScreen" class="hidden">
+
+    <h1 class="awardTitle">
+        And the Awards Go To... 🏆
+    </h1>
+
+    <p class="awardSubtitle">
+        Because you deserve every one of these ❤️
+    </p>
+
+    <div class="awardContainer">
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw1.jpeg" alt="CEO of Random Talks">
+            </div>
+            <h2>Best Smile Award 😁</h2>
+            <p>
+                Warning: This smile may cause instant happiness 😌✨
+            </p>
+        </div>
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw2.jpeg" alt="Professional Late Reply Champion">
+            </div>
+            <h2>🏆 Comfort Person Award</h2>
+            <p>
+                My safe place disguised as a person 🫶
+            </p>
+        </div>
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw3.jpeg" alt="Best Smile Award">
+            </div>
+            <h2>World's Best Hug 🫂(Virtual Included 🤗)</h2>
+            <p>
+                10/10 comfort, unlimited warmth, zero replacement available 🤍
+            </p>
+        </div>
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw4.jpeg" alt="Best Human Award">
+            </div>
+            <h2>Queen of Chaos Award 👑</h2>
+            <p>
+                Proof that chaos can actually be cute and lovable 🤌😂
+        </div>
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw5.jpeg" alt="Forever Friend Award">
+            </div>
+            <h2>The "I'm Lucky I Met You" Award 🎀</h2>
+            <p>
+                Some people become memories. You became home.
+            </p>
+        </div>
+
+        <div class="awardCard">
+            <div class="awardImage">
+                <img src="assets/photos/aw6.jpeg" alt="Birthday Queen">
+            </div>
+            <h2>Birthday Queen 👑</h2>
+            <p>
+                The day the world got a little brighter because you arrived ✨
+            </p>
+        </div>
+
+
+    </div>
+
+    <button class="lastSurpriseBtn" onclick="showCake()">
+        🎁 One Last Surprise
+    </button>
+
+</section>
+
+<!-- =======================
+CAKE
+======================= -->
+
+<section id="cakeScreen" class="hidden">
+
+    <h1 class="cakeTitle">
+        Make a Wish... 🎂
+    </h1>
+
+    <p class="cakeText">
+        Click the candle to make your birthday wish ✨
+    </p>
+
+    <div class="cakeContainer">
+
+        <!-- Candle -->
+        <div id="candle" onclick="blowCandle()">
+
+            <div id="flame"></div>
+
+            <div class="stick"></div>
+
+        </div>
+
+        <!-- Cake -->
+
+        <div class="cake">
+
+            <div class="layer top"></div>
+            <div class="layer middle"></div>
+            <div class="layer bottom"></div>
+
+        </div>
+
+    </div>
+
+    <h2 id="wishMessage" class="hidden">
+        🎉 Happie B'Dayyy Kavsss!!! ❤️ 🎉
+    </h2>
+
+    <button
+        id="finalButton"
+        class="hidden"
+        onclick="showFinalLetter()">
+
+        One More Thing ❤️
+
+    </button>
+
+</section>
+
+<!-- =======================
+FINAL LETTER
+======================= -->
+
+<section id="finalScreen" class="hidden">
+
+    <div class="nightSky"></div>
+
+    <div class="vignette"></div>
+
+    <div class="finalContainer">
+
+        <div class="heartFrame">
+            <img
+                src="assets/photos/fm.jpeg"
+                class="favoritePhoto"
+                alt="Favorite Memory">
+        </div>
+
+        <h1>Before You Go...</h1>
+
+        <div id="finalMessage"></div>
+
+        <button
+            id="hugButton"
+            class="hidden"
+            onclick="showHug()">
+
+            One Last Hug 🤍
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =======================
+ONE LAST HUG
+======================= -->
+
+<section id="hugScreen" class="hidden">
+
+    <div class="hugBackground"></div>
+
+    <div class="hugContainer">
+
+        <h1>One Last Hug 🤍</h1>
+
+        <p class="hugIntro">
+            Before this little journey ends...
+            here's one last memory.
+        </p>
+
+        <!-- Personal Video -->
+
+        <div class="videoBox">
+
+            <video
+                id="hugVideo"
+                controls
+                playsinline
+                preload="metadata">
+
+                <source
+                    src="assets/videos/hug.mp4"
+                    type="video/mp4">
+
+            </video>
+
+        </div>
+
+        <p id="hugMessage"></p>
+
+        <button
+            id="finishButton"
+            class="hidden"
+            onclick="endExperience()">
+
+            Until Our Next Memory ❤️🫂
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Music -->
+
+<audio id="bgMusic" loop>
+
+    <source src="assets/music/Theera_Ulaa.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+
+<!-- Butterfly Container -->
+
+<div id="butterflies"></div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
+
